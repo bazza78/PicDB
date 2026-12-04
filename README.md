@@ -115,7 +115,7 @@ Catalogue backups are validated snapshots of the catalogue data. They're separat
 
 ## How I've built it
 
-I've used AI as a development tool throughout the project but I've also spent a lot of time deciding how I want the application to behave, working through edge cases and refining the way the features fit together. The background controls, recovery workflows and care around original files are a big part of that.
+I've used AI as a development tool throughout the project to help (I am not used to this particular language, but it was fun learning enough to be able to contribute in a meaningful way!). I've also spent a lot of time deciding how I want the application to behave, working through edge cases and refining the way the features fit together. The background controls, recovery workflows and care around original files are a big part of that.
 
 PicDB is built with Swift, SwiftUI and AppKit, with SQLite through GRDB for the catalogue. It uses Apple's media and imaging frameworks, Apple Vision, and ONNX Runtime for local face and visual-search models.
 
